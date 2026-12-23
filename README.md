@@ -10,16 +10,16 @@
 
 這套 VAE（Visual Agent Engineering）方法適合處理公開情報與教學案例。首輪以人工傳遞副本，禁止接入正式環境、會員或健康資料。此版本提供操作文件，不含自動化程式。
 
-## VAE 系列專案定位
+## VAE 系列專案
 
-| Repository | 核心定位 |
-|---|---|
-| `ai-to-agent-vae` | VAE 核心方法論 |
-| `ai-to-agent-vae-framework` | VAE 通用工程框架 |
-| **`ai-to-agent-vae-hybrid`** | **VAE 混合式協作工程** |
-| `ai-to-agent-osd` | 多 Agent 協作決策模型 |
-| `ai-to-agent-re-agent` | 工作流程拆解與重組 |
-| `ai-to-agent-output-review` | 獨立驗收與品質管理 |
+| Repository | 核心定位 | 解決問題 |
+|---|---|---|
+| [ai-to-agent-vae](https://github.com/draiagent/ai-to-agent-vae) | VAE 核心方法論 | 如何設計 Agent 工程？ |
+| [ai-to-agent-vae-framework](https://github.com/draiagent/ai-to-agent-vae-framework) | VAE 通用工程框架 | 如何建立完整工程架構？ |
+| [ai-to-agent-vae-hybrid](https://github.com/draiagent/ai-to-agent-vae-hybrid) | VAE 混合式協作工程 | 如何實現雲地互補與資源配置？ |
+| [ai-to-agent-osd](https://github.com/draiagent/ai-to-agent-osd) | 多 Agent 協作決策模型 | 如何選擇協作模式？ |
+| [ai-to-agent-re-agent](https://github.com/draiagent/ai-to-agent-re-agent) | 工作流程拆解與重組 | 如何優化現有工作流程？ |
+| [ai-to-agent-output-review](https://github.com/draiagent/ai-to-agent-output-review) | 獨立驗收與品質管理 | 如何確保交付成果符合需求？ |
 
 本專案以每日晨報示範雲地分工與寫審交接。第一次試跑只需本專案的檔案，無須下載其他五個專案。
 
