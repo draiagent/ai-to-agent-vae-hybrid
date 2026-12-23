@@ -8,4 +8,4 @@
 - 標籤 `v0.2.0`
 - About｜以 VAE 混合式代理工程示範 Muse 雲端撰稿、Antigravity 與 Gemini 獨立審查，以及人工核准的晨報流程。
 - Topics｜ai-to-agent, vae, hybrid-agents, cloud-local, agent-workflow, human-in-the-loop, independent-review, muse, antigravity, gemini
-- 網站留空。公開，授權為保留所有權利。已建立 v0.1.1 與 v0.1.2 標籤，v0.2.0 待發布時建立。
+- 網站留空。公開，授權為保留所有權利。已建立 v0.1.1、v0.1.2 與 v0.2.0 標籤。
