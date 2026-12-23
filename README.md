@@ -52,7 +52,7 @@
 - [首輪驗收紀錄](docs/trial.md) 供人工記錄實際結果。
 - [發布說明與 GitHub 設定](RELEASE.md) · [更新紀錄](CHANGELOG.md) · [貢獻方式](CONTRIBUTING.md)
 
-專案 v0.1.1 · 2026-12-23｜採用架構草案 v0.3。以 Markdown、JSON、PNG 交接，尚未完成跨平台實測。先驗證逐條查證，再考慮 Drive 自動交接與 Obsidian 拆卡。
+專案 v0.1.2 · 2026-12-23｜採用架構草案 v0.3。以 Markdown、JSON、PNG 交接，尚未完成跨平台實測。先驗證逐條查證，再考慮 Drive 自動交接與 Obsidian 拆卡。
 
 ## 授權與作者
 
