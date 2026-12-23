@@ -49,10 +49,11 @@
 ## 文件與版本
 
 - [分工與決策](docs/architecture.md) 說明 VAD、任務權限及後續規劃。
-- [首輪驗收紀錄](docs/trial.md) 供人工記錄實際結果。
+- [三輪小規模實測結果](docs/results-2026-12-23.md) 記錄失敗、修正與限制。
+- [驗收紀錄表](docs/trial.md) 供人工記錄實際結果。
 - [發布說明與 GitHub 設定](RELEASE.md) · [更新紀錄](CHANGELOG.md) · [貢獻方式](CONTRIBUTING.md)
 
-專案 v0.1.2 · 2026-12-23｜採用架構草案 v0.3。以 Markdown、JSON、PNG 交接，尚未完成跨平台實測。先驗證逐條查證，再考慮 Drive 自動交接與 Obsidian 拆卡。
+專案 v0.2.0 · 2026-12-23｜採用架構草案 v0.3。已完成三輪小規模實測，以人工傳遞檔案。Drive 自動交接、排程與 Obsidian 拆卡尚未測試。圖卡為 v0.1 定稿，任務細節以文字版為準。
 
 ## 授權與作者
 
